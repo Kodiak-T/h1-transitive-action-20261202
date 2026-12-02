@@ -1,0 +1,6 @@
+name: H1 transitive lockfile marker
+description: Calls an inert owned action for lockfile verification.
+runs:
+  using: composite
+  steps:
+    - uses: Kodiak-T/h1-lockfile-source-20261202@v1
